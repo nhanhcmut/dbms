@@ -1,0 +1,4 @@
+postgres_data/
+cassandra_data/
+cassandra_logs/
+*.csv
